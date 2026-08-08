@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache/build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# editor and OS noise
+.DS_Store
+.vscode/
+
+# Secrets / local runtime environment
+.env
+OPENROUTER_API_KEY
